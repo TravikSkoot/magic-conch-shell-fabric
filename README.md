@@ -140,6 +140,7 @@ Supports multiple languages (English, German, Kölsch/Ripoarisch, Piratespeak, L
 
 ## Community
 
+- [License](LICENSE)
 - [Code of Conduct](docs/CODE_OF_CONDUCT.md)
 - [Contributing Guide](docs/CONTRIBUTING.md)
 - [Security Policy](docs/SECURITY.md)
